@@ -1,0 +1,12 @@
+spring:
+  application:
+    name: lead-management
+
+server:
+  port: 8080
+
+logging:
+  level:
+    com.tekion.crm.leads: DEBUG
+    root: INFO
+
